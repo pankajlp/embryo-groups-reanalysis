@@ -1,0 +1,33 @@
+
+===== stage25 =====
+         
+          n100 n300
+  control    3    3
+  thio       3    3
+genes before filtering: 42638 
+genes after filtering : 21731   (paper: 21,720)
+TMM factors: 1.051 0.992 1.023 1.049 0.978 0.949 1.002 1.012 0.947 1.051 1.020 0.935 
+control_300v100  FDR<0.05:     0   FDR<0.1:     0   p<0.05:   336
+thio_300v100     FDR<0.05:     0   FDR<0.1:     0   p<0.05:   154
+interaction      FDR<0.05:     0   FDR<0.1:     0   p<0.05:   256
+thio_effect      FDR<0.05:    17   FDR<0.1:    23   p<0.05:   343
+
+===== stage35 =====
+         
+          n100 n300
+  control    3    3
+  thio       3    3
+genes before filtering: 42638 
+genes after filtering : 25536   (paper: 21,720)
+TMM factors: 1.002 1.012 0.990 1.010 0.995 0.986 0.980 1.001 1.000 1.011 1.007 1.005 
+control_300v100  FDR<0.05:    32   FDR<0.1:    55   p<0.05:  2241
+thio_300v100     FDR<0.05:    16   FDR<0.1:    32   p<0.05:  1780
+interaction      FDR<0.05:     5   FDR<0.1:    11   p<0.05:  1969
+thio_effect      FDR<0.05:  2304   FDR<0.1:  3574   p<0.05:  6072
+
+--- stage 35 gene sets (FDR < 0.05) ---
+control 300v100: 32 genes
+thio    300v100: 16 genes
+shared          : 0 
+control only    : 32 
+thio only       : 16 

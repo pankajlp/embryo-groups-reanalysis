@@ -1,0 +1,38 @@
+
+################ s25 ################
+
+1. Interaction (does group-size effect differ by treatment?)
+   genes FDR<0.05: 0   FDR<0.1: 0  of 21731 
+
+2. Correlation of the two 300-vs-100 fold changes, all genes
+   Pearson r = 0.053   Spearman = 0.044
+   (a genuinely distinct signature predicts r near 0)
+
+################ s35 ################
+
+1. Interaction (does group-size effect differ by treatment?)
+   genes FDR<0.05: 5   FDR<0.1: 11  of 25536 
+
+2. Correlation of the two 300-vs-100 fold changes, all genes
+   Pearson r = -0.003   Spearman = 0.006
+   (a genuinely distinct signature predicts r near 0)
+
+3. The 32 control-significant genes, under thioridazine
+   fold-change correlation: r = -0.796
+   same direction: 21 of 32
+   median |logFC| control 0.75 vs thio 0.15
+   of these, nominally p<0.05 under thioridazine too: 7
+   interaction FDR<0.05 for any of them: 1
+
+   The 16 thio-significant genes, under control
+   fold-change correlation: r = 0.027
+   same direction: 9 of 16
+   of these, nominally p<0.05 under control too: 3
+   interaction FDR<0.05 for any of them: 4
+
+4. Non-overlap of the two lists
+   observed overlap: 0
+   expected if independent: 0.020 genes
+   P(at least one shared | independent) = 0.020
+   => zero overlap is the expected outcome for lists this small;
+      it is not evidence that the signatures differ.

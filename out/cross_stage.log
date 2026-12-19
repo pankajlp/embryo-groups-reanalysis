@@ -1,0 +1,23 @@
+genes tested at both stages: 20897 
+
+--- control 300 vs 100 ---
+stage-35 significant genes also tested at stage 25: 24 
+  their stage-25 fold changes: median -0.225, mean -0.219
+  same direction at stage 25: 2 of 24
+  correlation of stage-25 and stage-35 fold changes: r = -0.717
+  direction-aligned shift vs background: p = 0.000
+  nominally p<0.05 at stage 25: 2 of 24 (expected by chance 1.2)
+  geneSetTest (set up at stage 25, direction-aligned): p = 1.000
+
+--- thioridazine 300 vs 100 ---
+stage-35 significant genes also tested at stage 25: 14 
+  their stage-25 fold changes: median 0.047, mean 0.068
+  same direction at stage 25: 4 of 14
+  correlation of stage-25 and stage-35 fold changes: r = -0.059
+  direction-aligned shift vs background: p = 0.105
+  nominally p<0.05 at stage 25: 0 of 14 (expected by chance 0.7)
+  geneSetTest (set up at stage 25, direction-aligned): p = 0.853
+
+--- overall correlation of the group-size effect between stages ---
+control: r = -0.079
+thio   : r = -0.009

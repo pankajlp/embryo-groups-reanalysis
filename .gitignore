@@ -1,0 +1,5 @@
+Rlib/
+Rlib_shared
+.DS_Store
+out/fits.rds
+data/paper_*.xml
