@@ -2,7 +2,8 @@
 
 An independent reanalysis of the RNA-seq in:
 
-> Kuchling F. et al. "Embryos assist morphogenesis of others through calcium and ATP
+> Tung A., Sperry M.M., Clawson W., Pavuluri A., Bulatao S., Yue M., Martinez Flores R.,
+> Pai V.P., McMillen P., Kuchling F., Levin M. "Embryos assist morphogenesis of others through calcium and ATP
 > signaling mechanisms in collective teratogen resistance." *Nature Communications*
 > 15, 525 (2024). doi:[10.1038/s41467-023-44522-2](https://doi.org/10.1038/s41467-023-44522-2)
 

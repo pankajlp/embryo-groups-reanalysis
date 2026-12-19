@@ -1,5 +1,5 @@
 # Reproduction of the RNA-seq analysis in
-# Kuchling / Levin et al., "Embryos assist morphogenesis of others through calcium
+# Tung et al. (Levin lab), "Embryos assist morphogenesis of others through calcium
 # and ATP signaling mechanisms in collective teratogen resistance",
 # Nat Commun 15, 525 (2024). doi:10.1038/s41467-023-44522-2
 # Data: GSE245780 (stage 25) and GSE245781 (stage 35), SuperSeries GSE245782.

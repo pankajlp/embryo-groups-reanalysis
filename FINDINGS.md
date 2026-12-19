@@ -1,4 +1,4 @@
-# Reanalysis of the RNA-seq in Kuchling et al., *Nature Communications* 2024
+# Reanalysis of the RNA-seq in Tung et al., *Nature Communications* 2024
 
 **Paper:** "Embryos assist morphogenesis of others through calcium and ATP signaling
 mechanisms in collective teratogen resistance", Nat Commun 15, 525 (2024).
