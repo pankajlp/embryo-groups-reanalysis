@@ -7,4 +7,5 @@ Rscript reproduce.R
 Rscript distinct_signatures.R
 Rscript power_and_selection.R
 Rscript cross_stage.R
+Rscript dev_axis.R
 echo "Done. Logs and tables are in out/."

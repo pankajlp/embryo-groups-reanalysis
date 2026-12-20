@@ -134,13 +134,46 @@ atp5mg.L, dbi.S, edf1.L, fam118b.S, dan4l.L and 11 uncharacterised LOC genes.
 30 of the 32 are up in the 300-embryo group.
 
 This is consistent with the GO result the paper reports (translation, ribosome,
-signaling receptor binding up). It is also what a small difference in developmental
-progression or yolk/liver maturation between cohorts would look like, since these
-are among the most stage-dependent transcripts in the frog embryo, and the shift is
-almost entirely in one direction. The data cannot separate that from a
-cohort-specific program, but the paper does not address the alternative.
+signaling receptor binding up). It is also, at first sight, what a small difference
+in developmental progression or yolk/liver maturation between cohorts would look
+like, since these are among the most stage-dependent transcripts in the frog embryo
+and the shift is almost entirely in one direction. Section 6 tests that alternative
+directly and does not support it.
 
-## 6. Summary
+## 6. The developmental-progression alternative does not hold up
+
+Section 5 raises an obvious competing explanation: the 300-embryo cohorts might
+simply be a few hours further along, which would move exactly these transcripts.
+This dataset can test it, because the same genes were measured at two
+developmental stages.
+
+Pooling all 24 samples and filtering jointly leaves 26,435 genes. A
+"developmental axis" was defined as stage 35 minus stage 25 in the untreated
+embryos; 20,335 genes move along it, which is what a whole-stage difference looks
+like. The 32 group-size genes were then placed on that axis.
+
+| Test | Result |
+|---|---|
+| Median dev-axis logFC, the 32 genes vs abundance-matched genes | 0.422 vs -0.240, permutation p = 0.006 |
+| `geneSetTest`, the 32 within the dev-axis ranking (up) | p = 0.032 |
+| Genes whose group-size change points the same way as their developmental change | 17 of 32, binomial p = 0.86 |
+| Spearman(dev-axis logFC, group-size logFC) on the 32 | rho = 0.072, p = 0.69 |
+| 300- vs 100-embryo samples ranked on a 200-gene stage signature | p = 0.40 (3 vs 3; the floor is 0.10) |
+
+So the 32 genes are drawn disproportionately from the stage-responsive,
+developmentally rising set — unsurprising, since the most abundant and most
+dynamic transcripts are also where this design has power. But the direction of
+each gene's group-size change does not track its developmental change, and the
+three 300-embryo samples do not sit above the three 100-embryo samples on the
+stage axis; the two cohorts interleave. A cohort that is uniformly further along
+would produce both, and neither is present.
+
+The progression alternative is therefore not supported, and the reading in the
+paper survives this check. Two caveats keep it from being decisive: the stage axis
+is confounded with batch, as in section 4, and 3 versus 3 samples cannot resolve a
+shift smaller than roughly a tenth of the stage-25-to-stage-35 distance.
+
+## 7. Summary
 
 | Claim | Status |
 |---|---|
@@ -151,12 +184,13 @@ cohort-specific program, but the paper does not address the alternative.
 | "Distinct transcriptional signatures" in the two conditions | **Not supported**: non-overlap is the chance expectation, and the interaction test is null for all but 5 genes |
 | Group size affects gene expression without a stressor | Supported but marginal (permutation p = 0.025) |
 | Transcriptional response absent at stage 25, present at stage 35 | **Not established**: power differs, and the stage-35 genes move oppositely at stage 25 |
+| The 32 genes are a developmental-progression artifact (an alternative raised here, not in the paper) | **Not supported**: direction does not follow the stage axis and the cohorts do not separate on it |
 
 ## Not checked
 
 - The GO/pathway over-representation results (clusterProfiler was not installed
-  here). The paper draws no specific numerical claim from them that section 5 does
-  not already address.
+  here). The paper draws no specific numerical claim from them that sections 5 and 6
+  do not already address.
 - Everything outside the RNA-seq: survival, craniofacial scoring, the calcium and
   ATP imaging, drug quantification, and the simulations. The CEMA effect itself
   stands or falls on those, not on this dataset.

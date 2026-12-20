@@ -1,0 +1,44 @@
+genes present in both series: 42638 
+, ,  = n100
+
+     
+      control thio
+  s25       3    3
+  s35       3    3
+
+, ,  = n300
+
+     
+      control thio
+  s25       3    3
+  s35       3    3
+
+genes after the paper's filter, applied jointly: 26435 
+
+developmental axis: genes FDR<0.05: 20335 of 26435 
+
+--- the 32 group-size genes, of which 32 are testable here ---
+median dev-axis logFC, the 32 genes: 0.422 
+median dev-axis logFC, all others  : 0.101 
+of the 32 genes, 19 rise from stage 25 to stage 35
+of these, 30 are up in the 300-embryo group
+same direction on both axes: 17 of 32  (binomial p = 0.86)
+Spearman(dev axis, group-size effect) on the 32: rho = 0.072, p = 0.694
+geneSetTest, the 32 genes within the dev-axis ranking (up): 0.0324
+
+abundance-matched null (2000 draws): median dev-axis logFC 0.422 observed vs -0.240 expected
+  middle 95% of the null: -0.701 to 0.219; permutation p = 0.006
+
+--- genome-wide, all 26435 genes ---
+Spearman(dev axis, group-size effect at stage 35): rho = 0.038, p = 5.31e-10
+Spearman(dev axis, group-size effect at stage 25): rho = 0.092, p = 1.96e-50
+
+developmental signature: top 200 genes on the stage axis
+        sample size  score
+6 ContThio300C n300  0.305
+4 ContThio300A n300  0.110
+3 ContThio100C n100  0.026
+1 ContThio100A n100 -0.006
+5 ContThio300B n300 -0.187
+2 ContThio100B n100 -0.247
+Wilcoxon 300 vs 100 on the stage-35 controls: p = 0.400  (the smallest attainable value is 0.100)

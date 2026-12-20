@@ -52,6 +52,7 @@ Set `R_LIBS_USER=$PWD/Rlib` if you installed into the local library.
 | `distinct_signatures.R` | whether the two gene lists reflect genuinely different effects |
 | `power_and_selection.R` | permutation test of the selection artifact; power at each stage |
 | `cross_stage.R` | the stage-35 gene sets measured at stage 25 |
+| `dev_axis.R` | whether the group-size signature is a developmental-progression artifact |
 
 Outputs, including full per-gene tables, land in `out/`. `SHA256SUMS` records the
 downloaded data files.

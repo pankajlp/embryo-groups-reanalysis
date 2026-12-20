@@ -8,6 +8,7 @@
 
 suppressMessages({library(limma)})
 fits <- readRDS("out/fits.rds")
+set.seed(1)
 sink("out/cross_stage.log", split = TRUE)
 
 c25 <- fits$s25$res$control_300v100

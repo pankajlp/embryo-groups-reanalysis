@@ -14,7 +14,7 @@ stage-35 significant genes also tested at stage 25: 14
   their stage-25 fold changes: median 0.047, mean 0.068
   same direction at stage 25: 4 of 14
   correlation of stage-25 and stage-35 fold changes: r = -0.059
-  direction-aligned shift vs background: p = 0.105
+  direction-aligned shift vs background: p = 0.106
   nominally p<0.05 at stage 25: 0 of 14 (expected by chance 0.7)
   geneSetTest (set up at stage 25, direction-aligned): p = 0.853
 

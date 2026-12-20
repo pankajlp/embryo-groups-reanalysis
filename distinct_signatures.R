@@ -13,6 +13,7 @@
 
 suppressMessages({library(limma); library(edgeR)})
 fits <- readRDS("out/fits.rds")
+set.seed(1)
 sink("out/distinct_signatures.log", split = TRUE)
 
 for (st in c("s25", "s35")) {
